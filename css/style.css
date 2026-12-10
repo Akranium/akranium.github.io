@@ -106,6 +106,12 @@ p {
     border-radius: 2px;
 }
 
+/* Leave breathing room when a focused link is scrolled into view */
+
+a {
+    scroll-margin-block: 40px;
+}
+
 
 /* =====================================================
    3. HEADER AND NAVIGATION
