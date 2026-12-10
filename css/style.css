@@ -75,7 +75,7 @@ a::after {
 
 a:hover::after {
     transform: translateX(4px);
-}s
+}
 
 img {
     max-width: 100%;
@@ -306,7 +306,6 @@ main {
 
 .site-footer {
     background-color: var(--color-surface);
-    color: var(--color-background);
 
     padding: 30px 5%;
 

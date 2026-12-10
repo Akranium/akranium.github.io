@@ -44,4 +44,4 @@ The website uses a minimal visual style with a white, yellow, and black color pa
 
 ## 📄 License
 
-This project is open source and released under MIT lisence. Feel free to use parts of it for your own portfolio!
+This project is open source and released under the MIT License. Feel free to use parts of it for your own portfolio!
