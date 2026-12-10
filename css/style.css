@@ -94,6 +94,42 @@ p {
 
 
 /* =====================================================
+   2b. ACCESSIBILITY
+===================================================== */
+
+/* Skip link: hidden until focused with the keyboard */
+
+.skip-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+
+    padding: 10px 16px;
+
+    background-color: var(--color-text);
+    color: var(--color-background);
+
+    transform: translateY(-120%);
+    transition: none;
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+    color: var(--color-background);
+}
+
+/* Visible keyboard focus. Dark outline: the gold accents are under
+   3:1 contrast against the light backgrounds */
+
+:focus-visible {
+    outline: 2px solid var(--color-text);
+    outline-offset: 3px;
+    border-radius: 2px;
+}
+
+
+/* =====================================================
    3. HEADER AND NAVIGATION
 ===================================================== */
 
