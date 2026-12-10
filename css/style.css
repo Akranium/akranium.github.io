@@ -64,16 +64,16 @@ a:hover {
     color: var(--color-primary-hover);
 }
 
-/* Arrow after every link */
+/* Arrow after call-to-action links (add class="link-arrow") */
 
-a::after {
+.link-arrow::after {
     content: "→";
     display: inline-block;
     margin-left: 4px;
     transition: transform var(--transition);
 }
 
-a:hover::after {
+.link-arrow:hover::after {
     transform: translateX(4px);
 }
 
