@@ -10,17 +10,15 @@
 
 .home-introduction {
     padding: 120px 0 100px;
-    max-width: 760px;
+    max-width: 860px;
 }
 
 .home-introduction h1 {
-    font-size: clamp(2.7rem, 6vw, 4.2rem);
-    letter-spacing: -1.5px;
     margin-bottom: 30px;
 }
 
 .home-introduction p {
-    font-size: 1.05rem;
+    font-size: var(--text-lg);
     max-width: 680px;
     margin-bottom: 18px;
     line-height: 1.9;
@@ -36,7 +34,6 @@
 }
 
 .skills-overview h2 {
-    font-size: 2.1rem;
     margin-bottom: 12px;
 }
 
@@ -81,17 +78,17 @@
 }
 
 .skill-card h3 {
-    font-size: 1.45rem;
+    font-size: var(--text-2xl);
     margin-bottom: 15px;
 }
 
 .skill-card p {
-    font-size: 0.95rem;
+    font-size: var(--text-sm);
     margin-bottom: 25px;
 }
 
 .skill-card a {
-    font-size: 0.9rem;
+    font-size: var(--text-sm);
     margin-top: auto;
 }
 
@@ -106,7 +103,6 @@
 }
 
 .contact-section h2 {
-    font-size: 2.2rem;
     margin-bottom: 15px;
 }
 
@@ -188,10 +184,6 @@
 
     .home-introduction {
         padding: 75px 0 65px;
-    }
-
-    .home-introduction h1 {
-        font-size: 2.5rem;
     }
 
     .skills-overview {
