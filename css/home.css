@@ -1,0 +1,213 @@
+/* =====================================================
+   HOME PAGE STYLES
+   Used only by index.html, loaded after base.css.
+===================================================== */
+
+
+/* =====================================================
+   1. HOMEPAGE INTRODUCTION
+===================================================== */
+
+.home-introduction {
+    padding: 120px 0 100px;
+    max-width: 760px;
+}
+
+.home-introduction h1 {
+    font-size: clamp(2.7rem, 6vw, 4.2rem);
+    letter-spacing: -1.5px;
+    margin-bottom: 30px;
+}
+
+.home-introduction p {
+    font-size: 1.05rem;
+    max-width: 680px;
+    margin-bottom: 18px;
+    line-height: 1.9;
+}
+
+
+/* =====================================================
+   2. SKILL OVERVIEW
+===================================================== */
+
+.skills-overview {
+    padding: 55px 0 110px;
+}
+
+.skills-overview h2 {
+    font-size: 2.1rem;
+    margin-bottom: 12px;
+}
+
+.skills-overview > p {
+    margin-bottom: 40px;
+}
+
+
+/* Skill cards layout */
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+/* Individual skill cards */
+
+.skill-card {
+    background-color: var(--color-surface);
+
+    border: 1px solid var(--color-border);
+    border-radius: 5px;
+
+    padding: 32px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    min-height: 230px;
+
+    transition: var(--transition);
+}
+
+.skill-card:hover {
+    background-color: var(--color-surface-alt);
+    border-color: var(--color-primary);
+
+    transform: translateY(-3px);
+}
+
+.skill-card h3 {
+    font-size: 1.45rem;
+    margin-bottom: 15px;
+}
+
+.skill-card p {
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+}
+
+.skill-card a {
+    font-size: 0.9rem;
+    margin-top: auto;
+}
+
+
+/* =====================================================
+   3. CONTACT SECTION
+===================================================== */
+
+.contact-section {
+    padding: 70px 0 100px;
+    border-top: 1px solid var(--color-border);
+}
+
+.contact-section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.contact-section > p {
+    max-width: 600px;
+    margin-bottom: 30px;
+    line-height: 1.9;
+}
+
+/* Contact links */
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.contact-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Contact icons */
+
+.contact-icon {
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+
+    background-color: currentColor;
+
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+
+    flex-shrink: 0;
+}
+
+.email-icon {
+    mask-image: url("../images/icons/email.svg");
+    -webkit-mask-image: url("../images/icons/email.svg");
+}
+
+.github-icon {
+    mask-image: url("../images/icons/github.svg");
+    -webkit-mask-image: url("../images/icons/github.svg");
+}
+
+.linkedin-icon {
+    mask-image: url("../images/icons/linkedin.svg");
+    -webkit-mask-image: url("../images/icons/linkedin.svg");
+}
+
+
+/* =====================================================
+   4. RESPONSIVE DESIGN
+===================================================== */
+
+/* Tablets */
+
+@media (max-width: 900px) {
+
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* Mobile devices */
+
+@media (max-width: 600px) {
+
+    .home-introduction {
+        padding: 75px 0 65px;
+    }
+
+    .home-introduction h1 {
+        font-size: 2.5rem;
+    }
+
+    .skills-overview {
+        padding: 35px 0 75px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-card {
+        min-height: 190px;
+    }
+
+    .contact-section {
+        padding: 50px 0 75px;
+    }
+
+}
