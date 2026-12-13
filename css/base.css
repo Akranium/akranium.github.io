@@ -11,20 +11,43 @@
 ===================================================== */
 
 :root {
-    /* Colors: warm off-white paper, ink text, gold accent.
-       Text colors meet WCAG AA (4.5:1) on every background below. */
-    --color-background: #FBF8F1;     /* page */
-    --color-surface: #F3EDE0;        /* header, footer, cards */
-    --color-surface-alt: #FFF2B8;    /* hover highlight, text selection */
+    /* ---------- Palette ----------
+       Main colors: white, yellow, black. Accents: green, pink.
+       Change a color here and it updates everywhere. */
+    --white: #FFFFFF;
+    --black: #111111;
+    --grey: #555555;
+    --grey-light: #E5E5E5;
 
-    --color-primary: #8A6300;        /* link text (dark gold) */
-    --color-primary-hover: #6B4E00;
-    --color-accent: #D9A900;         /* bright gold: borders and decoration only, never text */
+    --yellow: #FFD23F;
+    --yellow-light: #FFF8DB;
+    --yellow-mid: #FFEC99;
 
-    --color-text: #1A1814;           /* ink */
-    --color-text-light: #66604F;     /* secondary text */
+    --green: #187040;         /* dark enough for text on white and yellow */
+    --green-light: #D3F9D8;
 
-    --color-border: #E6DFD0;
+    --pink: #B0124F;          /* dark enough for text on white and yellow */
+    --pink-bright: #E64980;   /* decoration only, not for text */
+    --pink-light: #FFDEEB;
+
+    /* ---------- What each color is used for ----------
+       Text colors meet WCAG AA (4.5:1) on the backgrounds they sit on. */
+    --color-background: var(--white);         /* page */
+    --color-text: var(--black);               /* headings, body text */
+    --color-text-light: var(--grey);          /* paragraphs */
+    --color-border: var(--grey-light);        /* lines, card borders */
+
+    --color-header: var(--yellow);            /* header band */
+    --color-footer: var(--black);             /* footer band */
+    --color-footer-text: #CFCFCF;
+
+    --color-surface: var(--yellow-light);     /* cards */
+    --color-surface-alt: var(--yellow-mid);   /* card hover */
+
+    --color-primary: var(--green);            /* links */
+    --color-primary-hover: var(--pink);       /* link hover */
+    --color-accent: var(--pink-bright);       /* card hover border */
+    --color-selection: var(--pink-light);     /* selected text */
 
     /* Spacing scale: use these for padding, margins and gaps */
     --space-1: 0.25rem;  /*  4px */
@@ -112,7 +135,7 @@ p {
 }
 
 ::selection {
-    background-color: var(--color-surface-alt);
+    background-color: var(--color-selection);
     color: var(--color-text);
 }
 
@@ -150,8 +173,7 @@ a {
 
     padding: 25px max(calc((100% - var(--content-width)) / 2), 5%);
 
-    background-color: var(--color-surface);
-    border-bottom: 1px solid var(--color-border);
+    background-color: var(--color-header);
 }
 
 .site-logo {
@@ -169,6 +191,11 @@ a {
 
 .main-navigation a {
     font-size: 0.9rem;
+    color: var(--color-text);
+}
+
+.main-navigation a:hover {
+    color: var(--color-primary-hover);
 }
 
 /* =====================================================
@@ -187,7 +214,7 @@ main {
 ===================================================== */
 
 .site-footer {
-    background-color: var(--color-surface);
+    background-color: var(--color-footer);
 
     padding: 30px 5%;
 
@@ -201,7 +228,7 @@ main {
 }
 
 .site-footer p {
-    color: var(--color-text-light);
+    color: var(--color-footer-text);
     font-size: 0.85rem;
 }
 
