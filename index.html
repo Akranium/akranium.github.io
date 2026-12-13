@@ -12,26 +12,25 @@
 
     <link rel="stylesheet" href="css/style.css">
 
-    <script src="js/main.js" defer></script>
+    <script src="js/layout.js"></script>
 </head>
 
 <body>
 
     <!-- HEADER AND NAVIGATION -->
 
-    <header class="site-header">
+    <site-header></site-header>
 
-        <span class="site-logo">
-            Mustafa Emre Ölmez
-        </span>
-
-        <nav class="main-navigation">
-            <a href="index.html">Home</a>
-            <a href="pages/programming.html">Programming</a>
-            <a href="pages/translation.html">Translation</a>
-        </nav>
-
-    </header>
+    <noscript>
+        <header class="site-header">
+            <span class="site-logo">Mustafa Emre Ölmez</span>
+            <nav class="main-navigation">
+                <a href="index.html">Home</a>
+                <a href="pages/programming.html">Programming</a>
+                <a href="pages/translation.html">Translation</a>
+            </nav>
+        </header>
+    </noscript>
 
 
     <!-- MAIN CONTENT -->
@@ -141,11 +140,7 @@
 
     <!-- FOOTER -->
 
-    <footer class="site-footer">
-
-        <p>© 2026 Akranium</p>
-
-    </footer>
+    <site-footer></site-footer>
 
 </body>
 </html>
