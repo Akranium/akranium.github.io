@@ -82,7 +82,7 @@
 
 .project-card:hover {
     background-color: var(--color-surface-alt);
-    border-color: var(--color-primary);
+    border-color: var(--color-accent);
 
     transform: translateY(-3px);
 }

@@ -11,18 +11,30 @@
 ===================================================== */
 
 :root {
-    /* Colors */
-    --color-background: #FFFFFF;
-    --color-surface: #F5F3EB;
-    --color-surface-alt: #FFF2B8;
+    /* Colors: warm off-white paper, ink text, gold accent.
+       Text colors meet WCAG AA (4.5:1) on every background below. */
+    --color-background: #FBF8F1;     /* page */
+    --color-surface: #F3EDE0;        /* header, footer, cards */
+    --color-surface-alt: #FFF2B8;    /* hover highlight, text selection */
 
-    --color-primary: #D9A900;
-    --color-primary-hover: #B58D00;
+    --color-primary: #8A6300;        /* link text (dark gold) */
+    --color-primary-hover: #6B4E00;
+    --color-accent: #D9A900;         /* bright gold: borders and decoration only, never text */
 
-    --color-text: #171717;
-    --color-text-light: #666666;
+    --color-text: #1A1814;           /* ink */
+    --color-text-light: #66604F;     /* secondary text */
 
-    --color-border: #E5E5E5;
+    --color-border: #E6DFD0;
+
+    /* Spacing scale: use these for padding, margins and gaps */
+    --space-1: 0.25rem;  /*  4px */
+    --space-2: 0.5rem;   /*  8px */
+    --space-3: 0.75rem;  /* 12px */
+    --space-4: 1rem;     /* 16px */
+    --space-5: 1.5rem;   /* 24px */
+    --space-6: 2rem;     /* 32px */
+    --space-7: 3rem;     /* 48px */
+    --space-8: 4rem;     /* 64px */
 
     /* Typography */
     --font-heading: Georgia, "Times New Roman", serif;
@@ -97,6 +109,11 @@ h1, h2, h3 {
 
 p {
     color: var(--color-text-light);
+}
+
+::selection {
+    background-color: var(--color-surface-alt);
+    color: var(--color-text);
 }
 
 
