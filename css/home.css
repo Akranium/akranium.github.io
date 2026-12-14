@@ -88,17 +88,6 @@
     transform: translateY(-3px);
 }
 
-/* Large numeral: decorative, hidden from screen readers */
-
-.skill-card-number {
-    margin-bottom: var(--space-5);
-
-    font-family: var(--font-heading);
-    font-size: clamp(2.5rem, 2rem + 2vw, 3.5rem);
-    line-height: 1;
-    color: var(--color-primary);
-}
-
 .skill-card h3 {
     font-size: var(--text-2xl);
     margin-bottom: 12px;
