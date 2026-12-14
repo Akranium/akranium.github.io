@@ -372,7 +372,7 @@ main {
 
 /* =====================================================
    8. BUTTONS
-   <a class="button button-primary">   dark, for the main action
+   <a class="button button-primary">   link color, for the main action
    <a class="button button-secondary"> outlined, for a second action
 ===================================================== */
 
@@ -391,13 +391,17 @@ main {
     line-height: 1.4;
 }
 
+/* Same colors as links, normal and hover, with dark text */
+
 .button-primary {
-    background-color: var(--color-text);
-    color: var(--color-background);
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--color-text);
 }
 
 .button-primary:hover {
-    background-color: transparent;
+    background-color: var(--color-primary-hover);
+    border-color: var(--color-primary-hover);
     color: var(--color-text);
 }
 
