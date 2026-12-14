@@ -52,14 +52,6 @@
     margin-bottom: 40px;
 }
 
-/* Projects grid */
-
-.projects-container {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-}
-
 /* Individual project cards */
 
 .project-card {
@@ -136,14 +128,6 @@
    4. RESPONSIVE DESIGN
 ===================================================== */
 
-@media (max-width: 900px) {
-
-    .projects-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-}
-
 @media (max-width: 600px) {
 
     .skill-introduction {
@@ -156,10 +140,6 @@
 
     .skill-projects {
         padding: 35px 0 75px;
-    }
-
-    .projects-container {
-        grid-template-columns: 1fr;
     }
 
     .project-card img {

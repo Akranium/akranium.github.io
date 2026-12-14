@@ -429,11 +429,16 @@ main {
 
 /* =====================================================
    9. CARD BOX
-   Frame around a group of cards (area cards on the home page,
-   project cards on skill pages): <div class="... card-box">
+   Framed 2-column grid of cards (project cards on skill pages,
+   area cards on the home page): <div class="card-box">
+   One column on mobile.
 ===================================================== */
 
 .card-box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+
     padding: var(--space-6);
 
     border: 1px solid var(--color-border);
@@ -466,6 +471,7 @@ main {
     }
 
     .card-box {
+        grid-template-columns: 1fr;
         padding: var(--space-4);
     }
 
