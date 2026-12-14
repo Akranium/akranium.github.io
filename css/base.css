@@ -48,6 +48,7 @@
     --color-background: #FFFFFF;
     --color-surface: #F5F3EB;
     --color-surface-alt: #FFF2B8;
+    --color-box: #FAF9F5;
 
     --color-primary: #D9A900;
     --color-primary-hover: #B58D00;
@@ -429,20 +430,41 @@ main {
 
 /* =====================================================
    9. CARD BOX
-   Framed 2-column grid of cards (project cards on skill pages,
-   area cards on the home page): <div class="card-box">
-   One column on mobile.
+   Framed group of cards with a title bar on top:
+   <div class="card-box">
+       <div class="card-box-bar"> <h2>Title</h2> </div>
+       <div class="card-box-grid"> cards </div>
+   </div>
+   Used for the area cards (home) and project cards (skill pages).
+   The grid is 2 columns, one column on mobile.
 ===================================================== */
 
 .card-box {
+    background-color: var(--color-box);
+
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+.card-box-bar {
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+
+    padding: var(--space-4) var(--space-6);
+}
+
+.card-box-bar p {
+    margin-top: var(--space-1);
+}
+
+.card-box-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 30px;
 
     padding: var(--space-6);
-
-    border: 1px solid var(--color-border);
-    border-radius: 8px;
 }
 
 
@@ -470,7 +492,11 @@ main {
         width: 88%;
     }
 
-    .card-box {
+    .card-box-bar {
+        padding: var(--space-4);
+    }
+
+    .card-box-grid {
         grid-template-columns: 1fr;
         padding: var(--space-4);
     }
