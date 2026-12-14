@@ -55,15 +55,6 @@
 }
 
 
-/* Skill cards layout */
-
-.skills-container {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-}
-
-
 /* Individual skill cards */
 
 .skill-card {
@@ -175,10 +166,6 @@
 
     .skills-overview {
         padding: 35px 0 75px;
-    }
-
-    .skills-container {
-        grid-template-columns: 1fr;
     }
 
     .skill-card {
