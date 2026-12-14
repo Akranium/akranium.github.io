@@ -302,6 +302,17 @@ main {
     font-size: var(--text-xs);
 }
 
+/* Arrow nudges up on hover, like the → arrows nudge right */
+
+.back-to-top-arrow {
+    display: inline-block;
+    transition: transform var(--transition);
+}
+
+.back-to-top:hover .back-to-top-arrow {
+    transform: translateY(-4px);
+}
+
 
 /* =====================================================
    7. ICONS

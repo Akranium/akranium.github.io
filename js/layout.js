@@ -82,7 +82,7 @@ customElements.define("site-footer", class extends HTMLElement {
                 <p class="footer-copyright">© ${new Date().getFullYear()} Akranium</p>
                 <ul class="footer-social">${socials}
                 </ul>
-                <a class="back-to-top" href="#">Back to top <span aria-hidden="true">↑</span></a>
+                <a class="back-to-top" href="#">Back to top <span class="back-to-top-arrow" aria-hidden="true">↑</span></a>
             </footer>`;
     }
 });
