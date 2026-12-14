@@ -74,6 +74,16 @@
     --text-3xl:  clamp(1.75rem, 1.4rem + 1.4vw, 2.25rem);    /* section headings (h2) */
     --text-4xl:  clamp(2.5rem, 1.6rem + 3.6vw, 4.25rem);     /* page titles (h1) */
 
+    /* Spacing scale: use these for padding, margins and gaps */
+    --space-1: 0.25rem;  /*  4px */
+    --space-2: 0.5rem;   /*  8px */
+    --space-3: 0.75rem;  /* 12px */
+    --space-4: 1rem;     /* 16px */
+    --space-5: 1.5rem;   /* 24px */
+    --space-6: 2rem;     /* 32px */
+    --space-7: 3rem;     /* 48px */
+    --space-8: 4rem;     /* 64px */
+
     /* Layout */
     --content-width: 1100px;
 
@@ -94,6 +104,12 @@
 
 html {
     scroll-behavior: smooth;
+}
+
+/* Keep the "hidden" attribute working even on elements whose class
+   sets a display value (e.g. a hidden .button) */
+[hidden] {
+    display: none !important;
 }
 
 body {
@@ -355,7 +371,60 @@ main {
 
 
 /* =====================================================
-   8. RESPONSIVE DESIGN
+   8. BUTTONS
+   <a class="button button-primary">   dark, for the main action
+   <a class="button button-secondary"> outlined, for a second action
+===================================================== */
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+
+    padding: var(--space-3) var(--space-5);
+
+    border: 2px solid var(--color-text);
+    border-radius: 5px;
+
+    font-size: var(--text-sm);
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.button-primary {
+    background-color: var(--color-text);
+    color: var(--color-background);
+}
+
+.button-primary:hover {
+    background-color: transparent;
+    color: var(--color-text);
+}
+
+.button-secondary {
+    background-color: transparent;
+    color: var(--color-text);
+}
+
+.button-secondary:hover {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+}
+
+/* Down arrow nudges down on hover, like → nudges right */
+
+.button-arrow-down {
+    display: inline-block;
+    transition: transform var(--transition);
+}
+
+.button:hover .button-arrow-down {
+    transform: translateY(4px);
+}
+
+
+/* =====================================================
+   9. RESPONSIVE DESIGN
 ===================================================== */
 
 /* Mobile devices */

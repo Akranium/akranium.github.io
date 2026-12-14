@@ -9,19 +9,43 @@
 ===================================================== */
 
 .home-introduction {
-    padding: 120px 0 100px;
+    padding: 104px 0 88px;
     max-width: 860px;
 }
 
-.home-introduction h1 {
-    margin-bottom: 30px;
+/* Small label above the title */
+
+.eyebrow {
+    margin-bottom: var(--space-4);
+
+    font-size: var(--text-xs);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
 }
 
-.home-introduction p {
+.home-introduction h1 {
+    margin-bottom: 28px;
+}
+
+.home-introduction p:not(.eyebrow) {
     font-size: var(--text-lg);
     max-width: 680px;
     margin-bottom: 18px;
     line-height: 1.9;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-7);
+}
+
+/* "See my work" lands with a little room above the section title */
+
+#areas {
+    scroll-margin-top: var(--space-6);
 }
 
 
@@ -147,7 +171,11 @@
 @media (max-width: 600px) {
 
     .home-introduction {
-        padding: 75px 0 65px;
+        padding: 64px 0 56px;
+    }
+
+    .hero-actions {
+        margin-top: var(--space-6);
     }
 
     .skills-overview {
