@@ -21,6 +21,13 @@ const NAV_LINKS = [
     { label: "Translation", path: "pages/translation.html" },
 ];
 
+/* Contact links: used in the footer on every page */
+const SOCIAL_LINKS = [
+    { label: "Email",    icon: "email-icon",    href: "mailto:akranium@proton.me" },
+    { label: "GitHub",   icon: "github-icon",   href: "https://github.com/Akranium" },
+    { label: "LinkedIn", icon: "linkedin-icon", href: "https://www.linkedin.com/in/mustafa-emre-olmez/" },
+];
+
 function siteUrl(path) {
     return new URL(path, SITE_ROOT).href;
 }
@@ -44,7 +51,7 @@ customElements.define("site-header", class extends HTMLElement {
 
         this.outerHTML = `
             <header class="site-header">
-                <span class="site-logo">Mustafa Emre Ölmez</span>
+                <a class="site-logo" href="${siteUrl("index.html")}">Mustafa Emre Ölmez</a>
                 <nav class="main-navigation">
                     ${links}
                 </nav>
@@ -57,9 +64,25 @@ customElements.define("site-header", class extends HTMLElement {
 
 customElements.define("site-footer", class extends HTMLElement {
     connectedCallback() {
+        const socials = SOCIAL_LINKS.map(({ label, icon, href }) => {
+            /* External sites open in a new tab; email opens the mail app */
+            const newTab = href.startsWith("http")
+                ? ' target="_blank" rel="noopener noreferrer"'
+                : "";
+            return `
+                <li>
+                    <a href="${href}" aria-label="${label}" title="${label}"${newTab}>
+                        <span class="contact-icon ${icon}" aria-hidden="true"></span>
+                    </a>
+                </li>`;
+        }).join("");
+
         this.outerHTML = `
             <footer class="site-footer">
-                <p>© ${new Date().getFullYear()} Akranium</p>
+                <p class="footer-copyright">© ${new Date().getFullYear()} Akranium</p>
+                <ul class="footer-social">${socials}
+                </ul>
+                <a class="back-to-top" href="#">Back to top <span aria-hidden="true">↑</span></a>
             </footer>`;
     }
 });
