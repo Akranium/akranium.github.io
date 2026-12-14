@@ -59,7 +59,7 @@
 
 .skills-container {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 20px;
 }
 
@@ -78,8 +78,6 @@
     flex-direction: column;
     align-items: flex-start;
 
-    min-height: 230px;
-
     transition: var(--transition);
 }
 
@@ -90,19 +88,49 @@
     transform: translateY(-3px);
 }
 
+/* Large numeral: decorative, hidden from screen readers */
+
+.skill-card-number {
+    margin-bottom: var(--space-5);
+
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 2rem + 2vw, 3.5rem);
+    line-height: 1;
+    color: var(--color-primary);
+}
+
 .skill-card h3 {
     font-size: var(--text-2xl);
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
 .skill-card p {
     font-size: var(--text-sm);
-    margin-bottom: 25px;
+    margin-bottom: var(--space-6);
+}
+
+/* Bottom row: project count on the left, link on the right */
+
+.skill-card-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: var(--space-2) var(--space-5);
+
+    width: 100%;
+    margin-top: auto;
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--color-border);
+}
+
+.skill-card-count {
+    font-size: var(--text-xs);
+    color: var(--color-text-light);
 }
 
 .skill-card a {
     font-size: var(--text-sm);
-    margin-top: auto;
 }
 
 
@@ -144,17 +172,6 @@
    4. RESPONSIVE DESIGN
 ===================================================== */
 
-/* Tablets */
-
-@media (max-width: 900px) {
-
-    .skills-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-}
-
-
 /* Mobile devices */
 
 @media (max-width: 600px) {
@@ -176,7 +193,7 @@
     }
 
     .skill-card {
-        min-height: 190px;
+        padding: 26px;
     }
 
     .contact-section {
