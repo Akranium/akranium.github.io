@@ -428,7 +428,21 @@ main {
 
 
 /* =====================================================
-   9. RESPONSIVE DESIGN
+   9. CARD BOX
+   Frame around a group of cards (area cards on the home page,
+   project cards on skill pages): <div class="... card-box">
+===================================================== */
+
+.card-box {
+    padding: var(--space-6);
+
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+}
+
+
+/* =====================================================
+   10. RESPONSIVE DESIGN
 ===================================================== */
 
 /* Mobile devices */
@@ -449,6 +463,10 @@ main {
 
     main {
         width: 88%;
+    }
+
+    .card-box {
+        padding: var(--space-4);
     }
 
     .site-footer {
