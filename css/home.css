@@ -125,19 +125,62 @@
     line-height: 1.9;
 }
 
-/* Contact links */
+/* Contact links: a row of tiles with icon, name, address and arrow */
 
 .contact-links {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 18px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
 }
 
-.contact-links a {
-    display: inline-flex;
+.contact-link {
+    display: flex;
     align-items: center;
-    gap: 12px;
+    gap: var(--space-4);
+
+    padding: var(--space-4) var(--space-5);
+
+    color: var(--color-text);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+
+    transition: var(--transition);
+}
+
+.contact-link:hover {
+    color: var(--color-text);
+    background-color: var(--color-surface-alt);
+    border-color: var(--color-primary);
+}
+
+/* Arrow sits at the far right of the tile */
+.contact-link::after {
+    margin-left: auto;
+    color: var(--color-primary);
+}
+
+.contact-link .contact-icon {
+    width: 26px;
+    height: 26px;
+}
+
+.contact-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.contact-label {
+    font-weight: 600;
+}
+
+.contact-detail {
+    font-size: var(--text-xs);
+    font-weight: 400;
+    color: var(--color-text-light);
+
+    overflow-wrap: anywhere;
 }
 
 /* =====================================================
@@ -145,6 +188,17 @@
 ===================================================== */
 
 /* Mobile devices */
+
+/* Tablets */
+
+@media (max-width: 900px) {
+
+    .contact-links {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+    }
+
+}
 
 @media (max-width: 600px) {
 
