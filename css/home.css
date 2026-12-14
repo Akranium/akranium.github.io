@@ -107,105 +107,7 @@
 
 
 /* =====================================================
-   3. ABOUT SECTION
-===================================================== */
-
-.about-section {
-    padding: 70px 0 90px;
-    border-top: 1px solid var(--color-border);
-}
-
-.about-section h2 {
-    margin-bottom: var(--space-6);
-}
-
-.about-layout {
-    display: grid;
-    grid-template-columns: 3fr 2fr;
-    gap: var(--space-8);
-    align-items: start;
-}
-
-.about-bio p {
-    max-width: 62ch;
-    font-size: var(--text-lg);
-    line-height: 1.8;
-}
-
-.about-bio p + p {
-    margin-top: var(--space-4);
-}
-
-.about-details h3 {
-    font-size: var(--text-lg);
-    margin-bottom: var(--space-3);
-}
-
-.about-details h3:not(:first-child) {
-    margin-top: var(--space-6);
-}
-
-/* Timeline: a vertical line with a dot per entry */
-
-.timeline {
-    list-style: none;
-    border-left: 2px solid var(--color-border);
-    padding-left: var(--space-5);
-}
-
-.timeline li {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-}
-
-.timeline li + li {
-    margin-top: var(--space-4);
-}
-
-.timeline li::before {
-    content: "";
-    position: absolute;
-    left: calc(-1 * var(--space-5) - 7px);
-    top: 0.45em;
-
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-
-    background-color: var(--color-primary);
-    border: 2px solid var(--color-background);
-}
-
-.timeline-year {
-    font-size: var(--text-xs);
-    color: var(--color-text-light);
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-}
-
-.timeline strong {
-    color: var(--color-text);
-}
-
-.timeline li > span:last-child {
-    color: var(--color-text-light);
-    font-size: var(--text-sm);
-}
-
-/* Placeholder text that still needs real content */
-
-.todo {
-    align-self: flex-start;
-    padding: 0 6px;
-    border: 1px dashed var(--color-text-light);
-    border-radius: 4px;
-}
-
-
-/* =====================================================
-   4. CONTACT SECTION
+   3. CONTACT SECTION
 ===================================================== */
 
 .contact-section {
@@ -239,21 +141,10 @@
 }
 
 /* =====================================================
-   5. RESPONSIVE DESIGN
+   4. RESPONSIVE DESIGN
 ===================================================== */
 
 /* Mobile devices */
-
-/* Tablets */
-
-@media (max-width: 900px) {
-
-    .about-layout {
-        grid-template-columns: 1fr;
-        gap: var(--space-6);
-    }
-
-}
 
 @media (max-width: 600px) {
 
@@ -271,14 +162,6 @@
 
     .skill-card {
         padding: 26px;
-    }
-
-    .about-section {
-        padding: 50px 0 65px;
-    }
-
-    .about-bio p {
-        font-size: var(--text-base);
     }
 
     .contact-section {
