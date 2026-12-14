@@ -469,7 +469,31 @@ main {
 
 
 /* =====================================================
-   10. RESPONSIVE DESIGN
+   10. TAGS
+   Small labels in a row: <ul class="tag-list"><li class="tag">…</li></ul>
+===================================================== */
+
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    list-style: none;
+}
+
+.tag {
+    padding: 4px 12px;
+
+    font-size: var(--text-xs);
+    color: var(--color-text);
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+}
+
+
+/* =====================================================
+   11. RESPONSIVE DESIGN
 ===================================================== */
 
 /* Mobile devices */
