@@ -68,29 +68,13 @@
     padding: 55px 0 100px;
 }
 
-/* Individual project cards */
+/* Individual project cards (look and click behaviour: .clickable-card in base.css) */
 
 .project-card {
-    position: relative;           /* holds the stretched link, see below */
-
     display: flex;
     flex-direction: column;
 
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: 8px;
-
     overflow: hidden;
-
-    transition: var(--transition);
-}
-
-.project-card:hover {
-    background-color: var(--color-surface-alt);
-    border-color: var(--color-primary);
-
-    transform: translateY(-3px);
-    box-shadow: 0 10px 24px rgba(23, 23, 23, 0.08);
 }
 
 /* Project image: 16:10 frame */
@@ -130,43 +114,11 @@
     margin-bottom: 22px;
 }
 
-/* Project link: the whole card is clickable.
-   The link's invisible ::before layer stretches over the card,
-   so a click anywhere on the card opens the project page. */
+/* Arrow link at the bottom right of the card */
 
-/* The link shows only its arrow, at the bottom right of the card.
-   Screen readers use its aria-label ("View project: …"). */
-.project-link {
+.project-card .card-link {
     margin-top: auto;
     align-self: flex-end;
-
-    font-size: var(--text-xl);
-    line-height: 1;
-}
-
-.project-link::after {
-    margin-left: 0;
-}
-
-.project-link::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-}
-
-/* Hovering anywhere on the card slides the arrow to the right */
-.project-card:hover .project-link::after {
-    transform: translateX(4px);
-}
-
-/* Keyboard focus outlines the whole card instead of just the link text */
-.project-card:has(.project-link:focus-visible) {
-    outline: 2px solid var(--color-text);
-    outline-offset: 3px;
-}
-
-.project-link:focus-visible {
-    outline: none;
 }
 
 /* =====================================================

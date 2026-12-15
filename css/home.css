@@ -49,26 +49,13 @@
 
 /* Individual skill cards */
 
+/* Look and click behaviour: .clickable-card in base.css */
 .skill-card {
-    background-color: var(--color-surface);
-
-    border: 1px solid var(--color-border);
-    border-radius: 5px;
-
     padding: 32px;
 
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-
-    transition: var(--transition);
-}
-
-.skill-card:hover {
-    background-color: var(--color-surface-alt);
-    border-color: var(--color-primary);
-
-    transform: translateY(-3px);
 }
 
 .skill-card h3 {
@@ -81,13 +68,13 @@
     margin-bottom: var(--space-6);
 }
 
-/* Bottom row: project count on the left, link on the right */
+/* Bottom row: project count on the left, arrow on the right */
 
 .skill-card-footer {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
-    align-items: baseline;
+    align-items: center;
     gap: var(--space-2) var(--space-5);
 
     width: 100%;
@@ -101,8 +88,9 @@
     color: var(--color-text-light);
 }
 
-.skill-card a {
-    font-size: var(--text-sm);
+/* Keeps the arrow on the right even before the count has loaded */
+.skill-card .card-link {
+    margin-left: auto;
 }
 
 
