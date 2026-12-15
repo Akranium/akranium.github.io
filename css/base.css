@@ -133,6 +133,7 @@ a {
     font-weight: 700;
     text-decoration: none;
     transition: var(--transition);
+    scroll-margin-block: 40px;    /* breathing room when a focused link is scrolled into view */
 }
 
 a:hover {
@@ -207,12 +208,6 @@ p {
     outline: 2px solid var(--color-text);
     outline-offset: 3px;
     border-radius: 2px;
-}
-
-/* Leave breathing room when a focused link is scrolled into view */
-
-a {
-    scroll-margin-block: 40px;
 }
 
 
