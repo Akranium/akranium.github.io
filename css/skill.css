@@ -122,22 +122,47 @@
     margin-bottom: 22px;
 }
 
-/* Project links */
+/* Project link: the whole card is clickable.
+   The link's invisible ::before layer stretches over the card,
+   so a click anywhere on the card opens the project page. */
 
-.project-links {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 12px 24px;
-    margin-top: auto;
+.project-card {
+    position: relative;
 }
 
-.project-links a {
-    display: inline-block;
-    font-family: var(--font-body);
-    font-size: var(--text-sm);
-    font-weight: 700;
-    line-height: 1.7;
+/* The link shows only its arrow, at the bottom right of the card.
+   Screen readers use its aria-label ("View project: …"). */
+.project-link {
+    margin-top: auto;
+    align-self: flex-end;
+
+    font-size: var(--text-xl);
+    line-height: 1;
+}
+
+.project-link::after {
+    margin-left: 0;
+}
+
+.project-link::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+/* Hovering anywhere on the card slides the arrow to the right */
+.project-card:hover .project-link::after {
+    transform: translateX(4px);
+}
+
+/* Keyboard focus outlines the whole card instead of just the link text */
+.project-card:has(.project-link:focus-visible) {
+    outline: 2px solid var(--color-text);
+    outline-offset: 3px;
+}
+
+.project-link:focus-visible {
+    outline: none;
 }
 
 /* =====================================================
