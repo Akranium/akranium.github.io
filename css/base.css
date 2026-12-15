@@ -119,7 +119,13 @@ body {
     color: var(--color-text);
 
     line-height: 1.7;
+
+    /* Column layout: on a page shorter than the screen,
+       main stretches so the footer sits at the bottom */
     min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
 }
 
 a {
@@ -268,6 +274,7 @@ a {
 ===================================================== */
 
 main {
+    flex: 1 0 auto;    /* fill the space above the footer */
     width: 90%;
     max-width: var(--content-width);
     margin: 0 auto;
@@ -330,6 +337,13 @@ main {
 .back-to-top {
     gap: 6px;
     font-size: var(--text-xs);
+}
+
+/* Short pages (no scrolling): link hidden by js/layout.js.
+   It keeps its space on desktop so the icons stay centred. */
+.back-to-top-unneeded {
+    visibility: hidden;
+    transition: none;    /* hide at once, without a fade on page load */
 }
 
 /* Arrow nudges up on hover, like the → arrows nudge right */
@@ -574,6 +588,12 @@ main {
 /* Mobile devices */
 
 @media (max-width: 600px) {
+
+    /* Stacked footer: no empty row where the link was */
+    .back-to-top-unneeded {
+        display: none;
+    }
+
 
     .site-header {
         flex-direction: column;

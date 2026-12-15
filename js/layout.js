@@ -92,5 +92,22 @@ customElements.define("site-footer", class extends HTMLElement {
                 </ul>
                 <a class="back-to-top" href="#">Back to top <span class="back-to-top-arrow" aria-hidden="true">↑</span></a>
             </footer>`;
+
+        hideBackToTopOnShortPages();
     }
 });
+
+
+/* "Back to top" is pointless on a page that fits on the screen without
+   scrolling, so it is hidden there. Checked again whenever the page
+   changes size (window resized, images or fonts loaded). */
+function hideBackToTopOnShortPages() {
+    const link = document.querySelector(".site-footer .back-to-top");
+
+    function update() {
+        const pageFits = document.documentElement.scrollHeight <= window.innerHeight + 1;
+        link.classList.toggle("back-to-top-unneeded", pageFits);
+    }
+
+    new ResizeObserver(update).observe(document.body);
+}
