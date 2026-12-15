@@ -39,13 +39,21 @@ function samePage(url) {
 }
 
 
-/* ---------- Header ---------- */
+/* ---------- Header ----------
+   A page that belongs under a nav item (a project page under
+   Programming, for example) names it in the "section" attribute:
+       <site-header section="pages/programming.html"></site-header>
+   That nav link is then marked too (aria-current="true"). */
 
 customElements.define("site-header", class extends HTMLElement {
     connectedCallback() {
+        const section = this.getAttribute("section");
+
         const links = NAV_LINKS.map(({ label, path }) => {
             const href = siteUrl(path);
-            const current = samePage(href) ? ' aria-current="page"' : "";
+            let current = "";
+            if (samePage(href)) current = ' aria-current="page"';
+            else if (path === section) current = ' aria-current="true"';
             return `<a href="${href}"${current}>${label}</a>`;
         }).join("\n");
 

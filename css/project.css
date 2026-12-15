@@ -1,0 +1,93 @@
+/* =====================================================
+   PROJECT PAGES (pages/projects/*.html)
+   Header (back link, title, summary, tags, links), then text sections.
+   One reading column, max 800px wide.
+===================================================== */
+
+/* Left-aligned with the header, like the other pages */
+.project-page > * {
+    max-width: 800px;
+}
+
+
+/* =====================================================
+   1. PROJECT HEADER
+===================================================== */
+
+.project-header {
+    padding: 70px 0 var(--space-7);
+}
+
+.project-breadcrumb {
+    display: inline-block;
+    margin-bottom: var(--space-5);
+    font-size: var(--text-sm);
+}
+
+.project-header h1 {
+    margin-bottom: var(--space-4);
+}
+
+.project-summary {
+    font-size: var(--text-lg);
+    line-height: 1.8;
+    margin-bottom: var(--space-5);
+}
+
+.project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-6);
+}
+
+
+/* =====================================================
+   2. PROJECT DETAILS
+===================================================== */
+
+.project-body {
+    padding: var(--space-7) 0 var(--space-6);
+}
+
+.project-body h2 {
+    font-size: var(--text-2xl);
+    margin-bottom: var(--space-3);
+}
+
+.project-body p {
+    line-height: 1.9;
+}
+
+.project-body p + h2 {
+    margin-top: var(--space-7);
+}
+
+/* Placeholder text that still needs your own words */
+.todo {
+    padding: var(--space-3) var(--space-4);
+    border: 1px dashed var(--color-text-light);
+    border-radius: 5px;
+}
+
+.project-back {
+    display: inline-block;
+    margin-bottom: 90px;
+}
+
+
+/* =====================================================
+   3. RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .project-header {
+        padding: 50px 0 var(--space-6);
+    }
+
+    .project-back {
+        margin-bottom: 65px;
+    }
+
+}

@@ -146,6 +146,19 @@ a:hover {
     transform: translateX(4px);
 }
 
+/* Arrow before "back" links (add class="link-back") */
+
+.link-back::before {
+    content: "←";
+    display: inline-block;
+    margin-right: 4px;
+    transition: transform var(--transition);
+}
+
+.link-back:hover::before {
+    transform: translateX(-4px);
+}
+
 img {
     max-width: 100%;
     display: block;
@@ -239,13 +252,13 @@ a {
     text-decoration-color: transparent;
 }
 
-/* Underline previews on hover and marks the page you are on */
+/* Underline previews on hover and marks the page (or section) you are on */
 
 .main-navigation a:hover {
     text-decoration-color: currentColor;
 }
 
-.main-navigation a[aria-current="page"] {
+.main-navigation a[aria-current] {
     color: var(--color-text);
     text-decoration-color: var(--color-primary);
 }
