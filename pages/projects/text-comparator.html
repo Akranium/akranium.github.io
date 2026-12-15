@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="TextComparator: a live website that compares two pieces of text, built with FastAPI and Python.">
+
+    <title>Portfolio | TextComparator</title>
+
+    <link rel="preload" href="../../fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/project.css">
+
+    <!-- LOADED SCRIPTS -->
+    <script src="../../js/layout.js"></script>
+    <script src="../../js/keyboardfocus.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <site-header section="pages/programming.html"></site-header>
+
+    <noscript>
+        <header class="site-header">
+            <a class="site-logo" href="../../index.html">Mustafa Emre Ölmez</a>
+            <nav class="main-navigation">
+                <a href="../../index.html">Home</a>
+                <a href="../programming.html">Programming</a>
+                <a href="../translation.html">Translation</a>
+            </nav>
+        </header>
+    </noscript>
+
+
+    <main class="project-page">
+
+        <!-- PROJECT HEADER -->
+
+        <section class="project-header">
+
+            <a class="link-back project-breadcrumb" href="../programming.html">Programming</a>
+
+            <h1>TextComparator</h1>
+
+            <p class="project-summary">
+                A live website that compares two pieces of text.
+            </p>
+
+            <ul class="tag-list" aria-label="Built with">
+                <li class="tag">Python</li>
+                <li class="tag">FastAPI</li>
+                <li class="tag">difflib</li>
+                <li class="tag">Vercel</li>
+            </ul>
+
+            <div class="project-actions">
+                <a class="button button-primary" href="https://text-comparator-sage.vercel.app"
+                   target="_blank" rel="noopener noreferrer">
+                    Visit Website
+                </a>
+
+                <a class="button button-secondary" href="https://github.com/Akranium/Text_Comparator"
+                   target="_blank" rel="noopener noreferrer">
+                    View Source Code
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- DETAILS -->
+
+        <section class="project-body">
+
+            <h2>Overview</h2>
+            <p>
+                This is a live website that allows you to compare two pieces of text.
+                Uses FastAPI to make requests to Python backend, which compares the texts using "difflib" library.
+            </p>
+
+            <h2>What I Did</h2>
+            <p class="todo">
+                TODO: What did you build yourself? For example: the comparison logic,
+                the API, the web page, the deployment.
+            </p>
+
+            <h2>What I Learned</h2>
+            <p class="todo">
+                TODO: What did this project teach you?
+            </p>
+
+        </section>
+
+
+        <a class="link-back project-back" href="../programming.html#projects">Back to all projects</a>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <site-footer></site-footer>
+
+</body>
+</html>
