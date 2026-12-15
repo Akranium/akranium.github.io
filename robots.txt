@@ -1,0 +1,5 @@
+# Every page may be crawled and indexed.
+User-agent: *
+Allow: /
+
+Sitemap: https://akranium.github.io/sitemap.xml
