@@ -114,11 +114,19 @@
     margin-bottom: 22px;
 }
 
-/* Arrow link at the bottom right of the card */
+/* Bottom row: tags on the left, arrow link on the right */
 
-.project-card .card-link {
+.project-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: var(--space-4);
+
     margin-top: auto;
-    align-self: flex-end;
+}
+
+.project-card-footer .card-link {
+    flex-shrink: 0;
 }
 
 /* =====================================================
