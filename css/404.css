@@ -1,0 +1,46 @@
+/* =====================================================
+   404 PAGE
+   Shown by GitHub Pages for any address that does not exist.
+===================================================== */
+
+.not-found {
+    padding: 104px 0 120px;
+}
+
+/* Narrow text column, left-aligned with the header */
+.not-found > * {
+    max-width: 680px;
+}
+
+/* Large gold "404" above the heading */
+.not-found-code {
+    font-family: var(--font-heading);
+    font-size: clamp(4rem, 3rem + 5vw, 7rem);
+    line-height: 1;
+    color: var(--color-primary);
+    margin-bottom: var(--space-4);
+}
+
+.not-found h1 {
+    margin-bottom: var(--space-4);
+}
+
+.not-found p:not(.not-found-code) {
+    font-size: var(--text-lg);
+    color: var(--color-text-light);
+}
+
+.not-found-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-6);
+}
+
+@media (max-width: 600px) {
+
+    .not-found {
+        padding: 64px 0 80px;
+    }
+
+}

@@ -10,27 +10,37 @@
 
     <title>Portfolio | Translation</title>
 
-    <link rel="stylesheet" href="../css/style.css">
+    <!-- Site icon (browser tab, bookmarks, phone home screen) -->
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
+
+    <link rel="preload" href="../fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/skill.css">
+
+    <!-- LOADED SCRIPTS -->
+    <script src="../js/layout.js"></script>
+    <script src="../js/keyboardfocus.js" defer></script>
 </head>
 
 <body>
 
     <!-- HEADER -->
 
-    <header class="site-header">
+    <site-header></site-header>
 
-        <span class="site-logo">
-            Mustafa Emre Ölmez
-        </span>
-
-        <nav class="main-navigation">
-            <a href="../index.html">Home</a>
-            <a href="programming.html">Programming</a>
-            <a href="translation.html">Translation</a>
-        </nav>
-
-    </header>
+    <noscript>
+        <header class="site-header">
+            <a class="site-logo" href="../index.html">Mustafa Emre Ölmez</a>
+            <nav class="main-navigation">
+                <a href="../index.html">Home</a>
+                <a href="programming.html">Programming</a>
+                <a href="translation.html">Translation</a>
+            </nav>
+        </header>
+    </noscript>
 
 
     <!-- SKILL INTRODUCTION -->
@@ -47,6 +57,18 @@
                 Plus, trying to translate jokes is fun!
             </p>
 
+            <ul class="tag-list skill-tags" aria-label="Languages">
+                <li class="tag">Turkish (native)</li>
+                <li class="tag">English</li>
+            </ul>
+
+            <div class="skill-actions">
+                <a class="button button-primary" href="#projects">
+                    See projects
+                    <span class="button-arrow-down" aria-hidden="true">↓</span>
+                </a>
+            </div>
+
         </section>
 
 
@@ -56,58 +78,80 @@
 
             <h2>About This Interest</h2>
 
-            <h3>How I Met</h3>
-            <p>
-                Before translation, I had already developed my English (I am Turkish) by watching videos.
-                One day, I saw a video that showcased a translation of a game I liked,
-                and I went "Why not?", and joined the team that made the translation.
-            </p>
+            <div class="skill-about-content">
 
-            <h3>Things I use</h3>
-            <p>
-                We are using Crowdin to manage the workflow, so yeah, I can navigate Crowdin.
-                Otherwise, I don't rely on anything other than my English and Turkish skills.
-            </p>
+                <div class="skill-about-block">
+                    <h3>How I Met</h3>
+                    <p>
+                        Before translation, I had already developed my English (I am Turkish) by watching videos.
+                        One day, I saw a video that showcased a translation of a game I liked,
+                        and I went "Why not?", and joined the team that made the translation.
+                    </p>
+                </div>
+
+                <div class="skill-about-block">
+                    <h3>Things I Use</h3>
+                    <p>
+                        We are using Crowdin to manage the workflow, so yeah, I can navigate Crowdin.
+                        Otherwise, I don't rely on anything other than my English and Turkish skills.
+                    </p>
+                </div>
+
+            </div>
 
         </section>
 
 
         <!-- PROJECTS -->
 
-        <section class="skill-projects">
+        <section class="skill-projects" id="projects">
 
-            <h2>Projects</h2>
+            <div class="card-box">
 
-            <div class="projects-container">
+                <div class="card-box-bar">
+                    <h2>Projects</h2>
+                </div>
+
+                <div class="card-box-grid">
 
                 <!-- PROJECT 1 -->
 
-                <article class="project-card">
+                <article class="project-card clickable-card">
 
-                    <img
-                        src="../images/translation/Deltarune Font Logo.jpg"
-                        alt="Project preview"
-                    >
+                    <div class="project-image">
+                        <img
+                            src="../images/translation/deltarune-font-logo.jpg"
+                            alt="Deltarune logo in pixel font with the subtitle &quot;Türkçe Yama&quot; (Turkish Patch)"
+                            width="2400"
+                            height="2400"
+                            loading="lazy"
+                        >
+                    </div>
 
                     <div class="project-information">
 
                         <h3>Deltarune Chapters 1-5 Turkish Patch (WIP)</h3>
 
                         <p>
-                            This is a translation of the game Deltarune made by Bluesoul Translation Team.
+                            This is a translation of the game Deltarune, made by the Bluesoul Translation Team.
                             It is still not complete, but it's almost finished.
-                            At the meantime, you can join our Discord from the link below.
+                            In the meantime, you can join our Discord.
                         </p>
-                        <div class="project-links">
-                            <a href="https://discord.gg/PBbYWrtcwD"
-                            target="_blank"
-                            rel="noopener noreferrer">
-                                Join Discord
-                            </a>
+                        <!-- Same tags as on the project page -->
+                        <div class="project-card-footer">
+                            <ul class="tag-list" aria-label="Tags">
+                                <li class="tag">Translation</li>
+                                <li class="tag">Turkish</li>
+                                <li class="tag">Crowdin</li>
+                            </ul>
+
+                            <a class="link-arrow card-link" href="projects/deltarune-turkish.html" aria-label="View project: Deltarune Chapters 1-5 Turkish Patch (WIP)"></a>
                         </div>
                     </div>
 
                 </article>
+
+                </div>
 
             </div>
 
@@ -118,11 +162,7 @@
 
     <!-- FOOTER -->
 
-    <footer class="site-footer">
-
-        <p>© 2026 Akranium</p>
-
-    </footer>
+    <site-footer></site-footer>
 
 </body>
 </html>

@@ -10,27 +10,37 @@
 
     <title>Portfolio | Programming</title>
 
-    <link rel="stylesheet" href="../css/style.css">
+    <!-- Site icon (browser tab, bookmarks, phone home screen) -->
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
+
+    <link rel="preload" href="../fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/skill.css">
+
+    <!-- LOADED SCRIPTS -->
+    <script src="../js/layout.js"></script>
+    <script src="../js/keyboardfocus.js" defer></script>
 </head>
 
 <body>
 
     <!-- HEADER -->
 
-    <header class="site-header">
+    <site-header></site-header>
 
-        <span class="site-logo">
-            Mustafa Emre Ölmez
-        </span>
-
-        <nav class="main-navigation">
-            <a href="../index.html">Home</a>
-            <a href="programming.html">Programming</a>
-            <a href="translation.html">Translation</a>
-        </nav>
-
-    </header>
+    <noscript>
+        <header class="site-header">
+            <a class="site-logo" href="../index.html">Mustafa Emre Ölmez</a>
+            <nav class="main-navigation">
+                <a href="../index.html">Home</a>
+                <a href="programming.html">Programming</a>
+                <a href="translation.html">Translation</a>
+            </nav>
+        </header>
+    </noscript>
 
 
     <!-- SKILL INTRODUCTION -->
@@ -47,6 +57,22 @@
                 Although, computers tell you what to do nowadays...
             </p>
 
+            <ul class="tag-list skill-tags" aria-label="Tools I use">
+                <li class="tag">Python</li>
+                <li class="tag">Java</li>
+                <li class="tag">Pygame</li>
+                <li class="tag">FastAPI</li>
+                <li class="tag">Linux</li>
+                <li class="tag">Hugging Face</li>
+            </ul>
+
+            <div class="skill-actions">
+                <a class="button button-primary" href="#projects">
+                    See projects
+                    <span class="button-arrow-down" aria-hidden="true">↓</span>
+                </a>
+            </div>
+
         </section>
 
 
@@ -56,38 +82,55 @@
 
             <h2>About This Interest</h2>
 
-            <h3>How I Met</h3>
-            <p>
-                I always had interest for coding, as I was familiar with computers (and gaming) when I was a kid.
-                But since it intimidated me, I never had the guts to try it.
-                Until college that is. Since then, this is my primary interest. Hopefully, it will be my job too!
-            </p>
+            <div class="skill-about-content">
 
-            <h3>Languages</h3>
-            <p>
-                I have started programming with Java, but I am recently learning Python and for now it has been better for me.
-                So I know Java and Python, but I am preferring Python right now. I am also familiar with Linux systems.
-            </p>
+                <div class="skill-about-block">
+                    <h3>How I Met</h3>
+                    <p>
+                        I have always been interested in coding, as I was familiar with computers (and gaming) when I was a kid.
+                        But since it intimidated me, I never had the guts to try it.
+                        Until college that is. Since then, this is my primary interest. Hopefully, it will be my job too!
+                    </p>
+                </div>
+
+                <div class="skill-about-block">
+                    <h3>Languages</h3>
+                    <p>
+                        I have started programming with Java, but I have recently been learning Python and for now it has been better for me.
+                        So I know Java and Python, but I prefer Python right now. I am also familiar with Linux systems.
+                    </p>
+                </div>
+
+            </div>
 
         </section>
 
 
         <!-- PROJECTS -->
 
-        <section class="skill-projects">
+        <section class="skill-projects" id="projects">
 
-            <h2>Projects</h2>
+            <div class="card-box">
 
-            <div class="projects-container">
+                <div class="card-box-bar">
+                    <h2>Projects</h2>
+                </div>
+
+                <div class="card-box-grid">
 
                 <!-- PROJECT 1: Asteroids -->
 
-                <article class="project-card">
+                <article class="project-card clickable-card">
 
-                    <img
-                        src="../images/programming/Asteroids.png"
-                        alt="Project preview"
-                    >
+                    <div class="project-image">
+                        <img
+                            src="../images/programming/Asteroids.png"
+                            alt="Asteroids gameplay: a triangular ship, a bullet and a round asteroid drawn as white outlines on black"
+                            width="403"
+                            height="224"
+                            loading="lazy"
+                        >
+                    </div>
 
                     <div class="project-information">
 
@@ -97,12 +140,14 @@
                             This is the classic Asteroids game implemented with Python using Pygame.
                             This has been my entrance project to Python.
                         </p>
-                        <div class="project-links">
-                            <a href="https://github.com/Akranium/Asteroids"
-                            target="_blank"
-                            rel="noopener noreferrer">
-                                View Project
-                            </a>
+                        <!-- Same tags as on the project page -->
+                        <div class="project-card-footer">
+                            <ul class="tag-list" aria-label="Tags">
+                                <li class="tag">Python</li>
+                                <li class="tag">Pygame</li>
+                            </ul>
+
+                            <a class="link-arrow card-link" href="projects/asteroids.html" aria-label="View project: Asteroids"></a>
                         </div>
 
                     </div>
@@ -111,12 +156,17 @@
 
                 <!-- PROJECT 2: TextComparator -->
 
-                <article class="project-card">
+                <article class="project-card clickable-card">
 
-                    <img
-                        src="../images/programming/Text_Comparator.png"
-                        alt="Project preview"
-                    >
+                    <div class="project-image">
+                        <img
+                            src="../images/programming/Text_Comparator.png"
+                            alt="TextComparator web app with side-by-side Original Text and Modified Text boxes and a Compare button"
+                            width="1120"
+                            height="550"
+                            loading="lazy"
+                        >
+                    </div>
 
                     <div class="project-information">
 
@@ -124,23 +174,19 @@
 
                         <p>
                             This is a live website that allows you to compare two pieces of text.
-                            Uses FastAPI to make requests to Python backend, which compares the texts using "difflib" library
+                            It uses FastAPI to make requests to a Python backend, which compares the texts using the "difflib" library.
                         </p>
 
-                        <div class="project-links">
+                        <!-- Same tags as on the project page -->
+                        <div class="project-card-footer">
+                            <ul class="tag-list" aria-label="Tags">
+                                <li class="tag">Python</li>
+                                <li class="tag">FastAPI</li>
+                                <li class="tag">difflib</li>
+                                <li class="tag">Vercel</li>
+                            </ul>
 
-                            <a href="https://text-comparator-sage.vercel.app"
-                            target="_blank"
-                            rel="noopener noreferrer">
-                                Visit Website
-                            </a>
-
-                            <a href="https://github.com/Akranium/Text_Comparator"
-                            target="_blank"
-                            rel="noopener noreferrer">
-                                View Source Code
-                            </a>
-
+                            <a class="link-arrow card-link" href="projects/text-comparator.html" aria-label="View project: TextComparator"></a>
                         </div>
 
                     </div>
@@ -149,42 +195,44 @@
 
                 <!-- PROJECT 3: Elecmark -->
 
-                <article class="project-card">
+                <article class="project-card clickable-card">
 
-                    <img
-                        src="../images/programming/Elecmark.png"
-                        alt="Project preview"
-                    >
+                    <div class="project-image">
+                        <img
+                            src="../images/programming/Elecmark.png"
+                            alt="Complex electronic circuit schematic with a large red question mark beside it"
+                            width="750"
+                            height="514"
+                            loading="lazy"
+                        >
+                    </div>
 
                     <div class="project-information">
 
                         <h3>Elecmark</h3>
 
                         <p>
-                            This is an AI benchmark consisting of university level electronics questions.
-                            You can visit the public demo freely on Github. The full benchmark is on Hugging Face with
+                            This is an AI benchmark consisting of university-level electronics questions.
+                            You can visit the public demo freely on GitHub. The full benchmark is on Hugging Face with
                             gated access.
                         </p>
 
-                        <div class="project-links">
+                        <!-- Same tags as on the project page -->
+                        <div class="project-card-footer">
+                            <ul class="tag-list" aria-label="Tags">
+                                <li class="tag">AI benchmark</li>
+                                <li class="tag">Electronics</li>
+                                <li class="tag">Hugging Face</li>
+                            </ul>
 
-                            <a href="https://github.com/Akranium/Elecmark_Demo"
-                            target="_blank"
-                            rel="noopener noreferrer">
-                                Github Demo
-                            </a>
-
-                            <a href="https://huggingface.co/datasets/Akranium/Elecmark"
-                            target="_blank"
-                            rel="noopener noreferrer">
-                                Full Benchmark
-                            </a>
-
+                            <a class="link-arrow card-link" href="projects/elecmark.html" aria-label="View project: Elecmark"></a>
                         </div>
 
                     </div>
 
                 </article>
+
+                </div>
 
             </div>
 
@@ -195,11 +243,7 @@
 
     <!-- FOOTER -->
 
-    <footer class="site-footer">
-
-        <p>© 2026 Akranium</p>
-
-    </footer>
+    <site-footer></site-footer>
 
 </body>
 </html>

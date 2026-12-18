@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Every page that should appear in search results.
+     Add a <url> entry here when you add a new page. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url><loc>https://akranium.github.io/</loc></url>
+    <url><loc>https://akranium.github.io/pages/programming.html</loc></url>
+    <url><loc>https://akranium.github.io/pages/translation.html</loc></url>
+    <url><loc>https://akranium.github.io/pages/projects/asteroids.html</loc></url>
+    <url><loc>https://akranium.github.io/pages/projects/text-comparator.html</loc></url>
+    <url><loc>https://akranium.github.io/pages/projects/elecmark.html</loc></url>
+    <url><loc>https://akranium.github.io/pages/projects/deltarune-turkish.html</loc></url>
+</urlset>
